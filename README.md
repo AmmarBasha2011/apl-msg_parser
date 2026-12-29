@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة msg_parser للغة APL
 
 مكتبة msg_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `msg_parser`.
